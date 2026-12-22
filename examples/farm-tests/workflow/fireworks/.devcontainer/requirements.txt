@@ -2,7 +2,7 @@ click==8.0.3
 FireWorks==1.9.7
 Flask==2.0.2
 flask-paginate==2021.12.28
-gunicorn==20.1.0
+gunicorn==22.0.0
 itsdangerous==2.0.1
 Jinja2==3.0.3
 MarkupSafe==2.0.1
