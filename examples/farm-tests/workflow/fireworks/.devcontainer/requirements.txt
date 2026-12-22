@@ -16,5 +16,5 @@ six==1.16.0
 tabulate==0.8.9
 tqdm==4.62.3
 wcwidth==0.2.13
-Werkzeug==2.0.2
+Werkzeug==3.1.9
 requests==2.26.0
